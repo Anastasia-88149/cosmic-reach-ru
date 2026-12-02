@@ -15,5 +15,5 @@ This translation is **not** an official localization. The game assets and origin
 - `translation\strings.json`- Main game strings in Russian.
 - `translation/quest.po`Quest and dialogue translations.
 - `docs\glossary.md`- Glossary with key terms ( work in progress).
- ## How to use?**
+ ## How to use?
 - This repository is intended for educational review and demonstration of localization skills. It is not a ready-to0instal mod.
