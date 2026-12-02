@@ -12,8 +12,7 @@ You can verify the approval in the official discussion thread: https://github.co
 ## Important
 This translation is **not** an official localization. The game assets and original content belong to thedevelopers of Cosmic Reach/ This repository only contains the translated text strings.
 ## What is inside?
-- `translation\strings.json`- Main game strings in Russian.
-- `translation/quest.po`Quest and dialogue translations.
-- `docs\glossary.md`- Glossary with key terms ( work in progress).
+- `base_block(ru).json` `base_items(ru).json` `game(ru).json` `tip(ru).json`- Main game strings in Russian.
+- `Cosmic Reach.xlsx`- Glossary with key terms ( work in progress). I've used Excel for quick term collection.
  ## How to use?
 - This repository is intended for educational review and demonstration of localization skills. It is not a ready-to0instal mod.
