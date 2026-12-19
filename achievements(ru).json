@@ -1,0 +1,12 @@
+{
+  "grantAchievementTemplate": "{0}Получено [{1}] достижение!",
+  "grantSecretAchievementTemplate": "{0}Заработано секретное достижение: [{1}]!",
+  "achievement_base:intercepted": "Перехвачен!",
+  "achievement_base:the_final_frontier": "Последний рубеж",
+  "achievement_base:0_0_11": "Версия 0.0.11",
+  "achievement_base:right_back_at_ya": "Ответный удар!",
+  "achievement_base:dolly": "Долли",
+  "achievementUnlocked": "Разблокировано",
+  "achievementLocked": "Заблокировано",
+  "achievementRequires": "Требуется"
+}
